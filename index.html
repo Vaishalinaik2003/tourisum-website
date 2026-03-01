@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADVENTURE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <h1 class="logo">ADVENTURE</h1>
+        <ul class="nav-links">
+            <li class="active"><a href="#"></a>Home</li>
+            <li><a href="#"></a>Tours</li>
+            <li><a href="#"></a>Explore</li>
+            <li><a href="#"></a>About</li>
+            <li class="ctn"><a href="#"></a>Contact</li>
+        </ul>
+        <img src="menu.jpg"alt="" class="menu-btn">
+    </nav>
+
+    
+    <header>
+        <div class="header-content">
+            <h2>Explore The Colorful World</h2>
+            <div class="line"></div>
+            <h1>A WONDERFUL GIFT</h1>
+            <a href="#" class="ctn">Learn More</a>
+        </div>
+    </header>
+    <!--==Events==-->
+    <section class="Events">
+        <div class="title">
+            <h1>Upcoming Events</h1>
+            <div class="line"></div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <img src="ad1.jpg" alt="">
+                <h4>Everest Camp Trek</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea velit, laudantium enim reprehenderit ducimus vitae nam perferendis, adipisci quia fugiat voluptate accusamus quidem repellat assumenda quas obcaecati eius quod porro.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div> 
+            <div class="col">
+                <img src="ad2.jpg" alt="">
+                <h4>Walking Holidays</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea velit, laudantium enim reprehenderit ducimus vitae nam perferendis, adipisci quia fugiat voluptate accusamus quidem repellat assumenda quas obcaecati eius quod porro.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="explore">
+        
+         <div class="explore-content">
+            <h1>EXPLORE THE WORLD</h1>
+            <div class="line"></div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut repellat perspiciatis ratione rerum sit. Fuga eum fugiat fugit aut ullam dolor, nisi at, sint quod, velit nulla officiis molestiae officia.</p>
+            <a href="#" class="ctn">Learn More</a>
+          
+         </div>
+      </section>
+
+      <section class="tours">
+        <div class="row">
+            <div class="col contact-col">
+                <h1>UPCOMING TOURS & DESTINATION</h1>
+                <div class="line"></div>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sit voluptate voluptas maiores laboriosam voluptatibus at, architecto officia incidunt fuga ullam praesentium voluptatem, excepturi deleniti autem. Consequatur, et! Repellat, praesentium officiis.</p>
+                <a href="#" class="ctn">Learn More</a>
+            </div>
+            <div class="col image-col">
+                <div class="image-gallery">
+                    <img src="img4.jpg" alt="">
+                    <img src="img5.jpg" alt="">
+                    <img src="img6.jpg" alt="">
+                    <img src="img7.jpg" alt="">
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <section class="footer">
+        <p>Contact Us Email: info@travelwebsite.com Phone: +91-123-456-7890</p>
+        <p>&copy; 2024 Travel Website. All rights reserved.</p>
+
+      </section>
+
+    <script>
+        const menuBtn = document.querySelector('.menu-btn')
+        const navlinks = document.querySelector('.nav-links')
+
+        menuBtn.addEventListener('click',()=>{
+            navlinks.classlist.toggle('mobile-menu')
+        })
+    </script>
+</body>
+</html>
